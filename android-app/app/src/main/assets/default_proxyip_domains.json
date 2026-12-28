@@ -1,0 +1,3378 @@
+[
+  {
+    "domain": "proxyip.cmliussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.US.CMLiussss.net",
+    "region": "US",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.SG.CMLiussss.net",
+    "region": "SG",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.JP.CMLiussss.net",
+    "region": "JP",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.HK.CMLiussss.net",
+    "region": "HK",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.KR.CMLiussss.net",
+    "region": "KR",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.DE.CMLiussss.net",
+    "region": "DE",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.FR.CMLiussss.net",
+    "region": "FR",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.NL.CMLiussss.net",
+    "region": "NL",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.UK.CMLiussss.net",
+    "region": "GB",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.GB.CMLiussss.net",
+    "region": "GB",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.CA.CMLiussss.net",
+    "region": "CA",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.TW.CMLiussss.net",
+    "region": "TW",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.AU.CMLiussss.net",
+    "region": "AU",
+    "category": "CMLiussss Core",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Aliyun.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Aliyun",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Oracle.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Oracle",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.DigitalOcean.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "DigitalOcean",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Vultr.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Vultr",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.DE.tp2024.CMLiussss.net",
+    "region": "DE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "verified",
+    "port": 2024
+  },
+  {
+    "domain": "bpb.yousef.isegaro.com",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "BPB",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "di.nscl.ir",
+    "region": "EU/US",
+    "category": "Community Verified",
+    "provider": "NiREvil",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "tr.diam4.ggff.net",
+    "region": "TR",
+    "category": "Community Verified",
+    "provider": "NiREvil",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxy.zjcloud.us.ci",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "ZJCloud",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "pyip.ygkkk.dpdns.org",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "YGKKK",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxy.farel.is-a.dev",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "Farel",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.leilaomi.cc.cd",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "Leilaomi",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "edtproxyip.lzj.pp.ua",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "LZJ",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "cdn.xn--b6gac.eu.org",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "EdgeTunnel",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "cdn-all.xn--b6gac.eu.org",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "EdgeTunnel",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "cdn-b100.xn--b6gac.eu.org",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "EdgeTunnel",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "edgetunnel.anycast.eu.org",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "EdgeTunnel",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "bestproxy.onecf.eu.org",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "OneCF",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "workers.cloudflare.cyou",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "Misaka",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ipdb.rr.nu",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "IPDB",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ts.hpc.tw",
+    "region": "TW",
+    "category": "Community Verified",
+    "provider": "HPC",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxy.xxxxxxxx.tk",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "Community",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "cloudflare.182682.xyz",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "182682",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "cf.zhetengsha.eu.org",
+    "region": "GLOBAL",
+    "category": "Community Verified",
+    "provider": "Zhetengsha",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "cdn-seek-b090-2a5cee4bb04a.hk-cctv.com",
+    "region": "HK",
+    "category": "Community Verified",
+    "provider": "Misaka",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.fxxk.dedyn.io",
+    "region": "US",
+    "category": "FXXK Dedyn",
+    "provider": "FXXK",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.us.fxxk.dedyn.io",
+    "region": "US",
+    "category": "FXXK Dedyn",
+    "provider": "FXXK",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.sg.fxxk.dedyn.io",
+    "region": "SG",
+    "category": "FXXK Dedyn",
+    "provider": "FXXK",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.jp.fxxk.dedyn.io",
+    "region": "JP",
+    "category": "FXXK Dedyn",
+    "provider": "FXXK",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.hk.fxxk.dedyn.io",
+    "region": "HK",
+    "category": "FXXK Dedyn",
+    "provider": "FXXK",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.kr.fxxk.dedyn.io",
+    "region": "KR",
+    "category": "FXXK Dedyn",
+    "provider": "FXXK",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.aliyun.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Dedyn",
+    "provider": "Aliyun",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.oracle.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Dedyn",
+    "provider": "Oracle",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.digitalocean.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Dedyn",
+    "provider": "DigitalOcean",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.vultr.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Dedyn",
+    "provider": "Vultr",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.multacom.fxxk.dedyn.io",
+    "region": "US",
+    "category": "FXXK Dedyn",
+    "provider": "Multacom",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz",
+    "provider": "090227",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.aliyun.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz",
+    "provider": "Aliyun",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.oracle.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz",
+    "provider": "Oracle",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.digitalocean.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz",
+    "provider": "DigitalOcean",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.vultr.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz",
+    "provider": "Vultr",
+    "tier": "verified",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.FI.CMLiussss.net",
+    "region": "FI",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.SE.CMLiussss.net",
+    "region": "SE",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.NO.CMLiussss.net",
+    "region": "NO",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.DK.CMLiussss.net",
+    "region": "DK",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.PL.CMLiussss.net",
+    "region": "PL",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.IT.CMLiussss.net",
+    "region": "IT",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.ES.CMLiussss.net",
+    "region": "ES",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.PT.CMLiussss.net",
+    "region": "PT",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.CH.CMLiussss.net",
+    "region": "CH",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.AT.CMLiussss.net",
+    "region": "AT",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.BE.CMLiussss.net",
+    "region": "BE",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.IE.CMLiussss.net",
+    "region": "IE",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.CZ.CMLiussss.net",
+    "region": "CZ",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.RO.CMLiussss.net",
+    "region": "RO",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.BG.CMLiussss.net",
+    "region": "BG",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.HU.CMLiussss.net",
+    "region": "HU",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.GR.CMLiussss.net",
+    "region": "GR",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.TR.CMLiussss.net",
+    "region": "TR",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.RU.CMLiussss.net",
+    "region": "RU",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.UA.CMLiussss.net",
+    "region": "UA",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.LT.CMLiussss.net",
+    "region": "LT",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.LV.CMLiussss.net",
+    "region": "LV",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.EE.CMLiussss.net",
+    "region": "EE",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.SK.CMLiussss.net",
+    "region": "SK",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.MD.CMLiussss.net",
+    "region": "MD",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.RS.CMLiussss.net",
+    "region": "RS",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.HR.CMLiussss.net",
+    "region": "HR",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.LU.CMLiussss.net",
+    "region": "LU",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.AE.CMLiussss.net",
+    "region": "AE",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.IL.CMLiussss.net",
+    "region": "IL",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.SA.CMLiussss.net",
+    "region": "SA",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.IN.CMLiussss.net",
+    "region": "IN",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.MY.CMLiussss.net",
+    "region": "MY",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.TH.CMLiussss.net",
+    "region": "TH",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.VN.CMLiussss.net",
+    "region": "VN",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.ID.CMLiussss.net",
+    "region": "ID",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.PH.CMLiussss.net",
+    "region": "PH",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.NZ.CMLiussss.net",
+    "region": "NZ",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.BR.CMLiussss.net",
+    "region": "BR",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.AR.CMLiussss.net",
+    "region": "AR",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.CL.CMLiussss.net",
+    "region": "CL",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.MX.CMLiussss.net",
+    "region": "MX",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.CO.CMLiussss.net",
+    "region": "CO",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.ZA.CMLiussss.net",
+    "region": "ZA",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.AM.CMLiussss.net",
+    "region": "AM",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.GE.CMLiussss.net",
+    "region": "GE",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.KZ.CMLiussss.net",
+    "region": "KZ",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.AZ.CMLiussss.net",
+    "region": "AZ",
+    "category": "CMLiussss Regions",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "sjc.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "lax.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "sea.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "dfw.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ord.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "iad.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ewr.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "atl.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "mia.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "den.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "phx.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "slc.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "bos.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "iah.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "msp.proxyip.cmliussss.net",
+    "region": "US",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "yyz.proxyip.cmliussss.net",
+    "region": "CA",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "yvr.proxyip.cmliussss.net",
+    "region": "CA",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "yul.proxyip.cmliussss.net",
+    "region": "CA",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "fra.proxyip.cmliussss.net",
+    "region": "DE",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "muc.proxyip.cmliussss.net",
+    "region": "DE",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ham.proxyip.cmliussss.net",
+    "region": "DE",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "dus.proxyip.cmliussss.net",
+    "region": "DE",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "txl.proxyip.cmliussss.net",
+    "region": "DE",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ams.proxyip.cmliussss.net",
+    "region": "NL",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "lhr.proxyip.cmliussss.net",
+    "region": "GB",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "man.proxyip.cmliussss.net",
+    "region": "GB",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "cdg.proxyip.cmliussss.net",
+    "region": "FR",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "mrs.proxyip.cmliussss.net",
+    "region": "FR",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "arn.proxyip.cmliussss.net",
+    "region": "SE",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "hel.proxyip.cmliussss.net",
+    "region": "FI",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "osl.proxyip.cmliussss.net",
+    "region": "NO",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "cph.proxyip.cmliussss.net",
+    "region": "DK",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "waw.proxyip.cmliussss.net",
+    "region": "PL",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "zrh.proxyip.cmliussss.net",
+    "region": "CH",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "vie.proxyip.cmliussss.net",
+    "region": "AT",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "bru.proxyip.cmliussss.net",
+    "region": "BE",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "dub.proxyip.cmliussss.net",
+    "region": "IE",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "mad.proxyip.cmliussss.net",
+    "region": "ES",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "bcn.proxyip.cmliussss.net",
+    "region": "ES",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "lis.proxyip.cmliussss.net",
+    "region": "PT",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "mxp.proxyip.cmliussss.net",
+    "region": "IT",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "fco.proxyip.cmliussss.net",
+    "region": "IT",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "prg.proxyip.cmliussss.net",
+    "region": "CZ",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "bud.proxyip.cmliussss.net",
+    "region": "HU",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "otp.proxyip.cmliussss.net",
+    "region": "RO",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "sof.proxyip.cmliussss.net",
+    "region": "BG",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ath.proxyip.cmliussss.net",
+    "region": "GR",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ist.proxyip.cmliussss.net",
+    "region": "TR",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "sin.proxyip.cmliussss.net",
+    "region": "SG",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "hkg.proxyip.cmliussss.net",
+    "region": "HK",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "nrt.proxyip.cmliussss.net",
+    "region": "JP",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "kix.proxyip.cmliussss.net",
+    "region": "JP",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "icn.proxyip.cmliussss.net",
+    "region": "KR",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "tpe.proxyip.cmliussss.net",
+    "region": "TW",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "syd.proxyip.cmliussss.net",
+    "region": "AU",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "mel.proxyip.cmliussss.net",
+    "region": "AU",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "dxb.proxyip.cmliussss.net",
+    "region": "AE",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "bom.proxyip.cmliussss.net",
+    "region": "IN",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "maa.proxyip.cmliussss.net",
+    "region": "IN",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "del.proxyip.cmliussss.net",
+    "region": "IN",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "kul.proxyip.cmliussss.net",
+    "region": "MY",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "bkk.proxyip.cmliussss.net",
+    "region": "TH",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "gru.proxyip.cmliussss.net",
+    "region": "BR",
+    "category": "CMLiussss Colo",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.AWS.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "AWS",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.GCP.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "GCP",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Azure.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Azure",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Hetzner.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Hetzner",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.OVH.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "OVH",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Linode.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Linode",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Akamai.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Akamai",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Contabo.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Contabo",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Netcup.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Netcup",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.BuyVM.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "BuyVM",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.RackNerd.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "RackNerd",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.CloudCone.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "CloudCone",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.DMIT.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "DMIT",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Bandwagon.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Bandwagon",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Stark.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Stark",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.PQHosting.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "PQHosting",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.DataCamp.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "DataCamp",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.M247.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "M247",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.LeaseWeb.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "LeaseWeb",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Scaleway.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Scaleway",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.UpCloud.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "UpCloud",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Kimsufi.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Kimsufi",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Tencent.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Tencent",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Huawei.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Huawei",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.UCloud.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "UCloud",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.LightNode.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "LightNode",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Kamatera.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Kamatera",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Hostinger.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Hostinger",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.IONOS.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "IONOS",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Multacom.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Multacom",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Colocrossing.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Colocrossing",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Psychz.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Psychz",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Zenlayer.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Zenlayer",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.GCore.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "GCore",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.Melbicom.CMLiussss.net",
+    "region": "GLOBAL",
+    "category": "CMLiussss Cloud",
+    "provider": "Melbicom",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ProxyIP.DE.tp8443.CMLiussss.net",
+    "region": "DE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.DE.tp2053.CMLiussss.net",
+    "region": "DE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.DE.tp2083.CMLiussss.net",
+    "region": "DE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.DE.tp2087.CMLiussss.net",
+    "region": "DE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.DE.tp2096.CMLiussss.net",
+    "region": "DE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.NL.tp8443.CMLiussss.net",
+    "region": "NL",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.NL.tp2053.CMLiussss.net",
+    "region": "NL",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.NL.tp2083.CMLiussss.net",
+    "region": "NL",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.NL.tp2087.CMLiussss.net",
+    "region": "NL",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.NL.tp2096.CMLiussss.net",
+    "region": "NL",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.US.tp8443.CMLiussss.net",
+    "region": "US",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.US.tp2053.CMLiussss.net",
+    "region": "US",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.US.tp2083.CMLiussss.net",
+    "region": "US",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.US.tp2087.CMLiussss.net",
+    "region": "US",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.US.tp2096.CMLiussss.net",
+    "region": "US",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.SG.tp8443.CMLiussss.net",
+    "region": "SG",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.SG.tp2053.CMLiussss.net",
+    "region": "SG",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.SG.tp2083.CMLiussss.net",
+    "region": "SG",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.SG.tp2087.CMLiussss.net",
+    "region": "SG",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.SG.tp2096.CMLiussss.net",
+    "region": "SG",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.HK.tp8443.CMLiussss.net",
+    "region": "HK",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.HK.tp2053.CMLiussss.net",
+    "region": "HK",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.HK.tp2083.CMLiussss.net",
+    "region": "HK",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.HK.tp2087.CMLiussss.net",
+    "region": "HK",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.HK.tp2096.CMLiussss.net",
+    "region": "HK",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.JP.tp8443.CMLiussss.net",
+    "region": "JP",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.JP.tp2053.CMLiussss.net",
+    "region": "JP",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.JP.tp2083.CMLiussss.net",
+    "region": "JP",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.JP.tp2087.CMLiussss.net",
+    "region": "JP",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.JP.tp2096.CMLiussss.net",
+    "region": "JP",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.KR.tp8443.CMLiussss.net",
+    "region": "KR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.KR.tp2053.CMLiussss.net",
+    "region": "KR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.KR.tp2083.CMLiussss.net",
+    "region": "KR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.KR.tp2087.CMLiussss.net",
+    "region": "KR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.KR.tp2096.CMLiussss.net",
+    "region": "KR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.GB.tp8443.CMLiussss.net",
+    "region": "GB",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.GB.tp2053.CMLiussss.net",
+    "region": "GB",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.GB.tp2083.CMLiussss.net",
+    "region": "GB",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.GB.tp2087.CMLiussss.net",
+    "region": "GB",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.GB.tp2096.CMLiussss.net",
+    "region": "GB",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.FR.tp8443.CMLiussss.net",
+    "region": "FR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.FR.tp2053.CMLiussss.net",
+    "region": "FR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.FR.tp2083.CMLiussss.net",
+    "region": "FR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.FR.tp2087.CMLiussss.net",
+    "region": "FR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.FR.tp2096.CMLiussss.net",
+    "region": "FR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.FI.tp8443.CMLiussss.net",
+    "region": "FI",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.FI.tp2053.CMLiussss.net",
+    "region": "FI",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.FI.tp2083.CMLiussss.net",
+    "region": "FI",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.FI.tp2087.CMLiussss.net",
+    "region": "FI",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.FI.tp2096.CMLiussss.net",
+    "region": "FI",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.SE.tp8443.CMLiussss.net",
+    "region": "SE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.SE.tp2053.CMLiussss.net",
+    "region": "SE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.SE.tp2083.CMLiussss.net",
+    "region": "SE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.SE.tp2087.CMLiussss.net",
+    "region": "SE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.SE.tp2096.CMLiussss.net",
+    "region": "SE",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "ProxyIP.TR.tp8443.CMLiussss.net",
+    "region": "TR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 8443
+  },
+  {
+    "domain": "ProxyIP.TR.tp2053.CMLiussss.net",
+    "region": "TR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2053
+  },
+  {
+    "domain": "ProxyIP.TR.tp2083.CMLiussss.net",
+    "region": "TR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2083
+  },
+  {
+    "domain": "ProxyIP.TR.tp2087.CMLiussss.net",
+    "region": "TR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2087
+  },
+  {
+    "domain": "ProxyIP.TR.tp2096.CMLiussss.net",
+    "region": "TR",
+    "category": "CMLiussss TP-Port",
+    "provider": "CMLiussss",
+    "tier": "matrix",
+    "port": 2096
+  },
+  {
+    "domain": "proxyip.de.fxxk.dedyn.io",
+    "region": "DE",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.nl.fxxk.dedyn.io",
+    "region": "NL",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.uk.fxxk.dedyn.io",
+    "region": "UK",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.gb.fxxk.dedyn.io",
+    "region": "GB",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.fr.fxxk.dedyn.io",
+    "region": "FR",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.tw.fxxk.dedyn.io",
+    "region": "TW",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ca.fxxk.dedyn.io",
+    "region": "CA",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.au.fxxk.dedyn.io",
+    "region": "AU",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.fi.fxxk.dedyn.io",
+    "region": "FI",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.se.fxxk.dedyn.io",
+    "region": "SE",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.pl.fxxk.dedyn.io",
+    "region": "PL",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.it.fxxk.dedyn.io",
+    "region": "IT",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.es.fxxk.dedyn.io",
+    "region": "ES",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ch.fxxk.dedyn.io",
+    "region": "CH",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.at.fxxk.dedyn.io",
+    "region": "AT",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.be.fxxk.dedyn.io",
+    "region": "BE",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.tr.fxxk.dedyn.io",
+    "region": "TR",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ru.fxxk.dedyn.io",
+    "region": "RU",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.in.fxxk.dedyn.io",
+    "region": "IN",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.br.fxxk.dedyn.io",
+    "region": "BR",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ae.fxxk.dedyn.io",
+    "region": "AE",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.no.fxxk.dedyn.io",
+    "region": "NO",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.dk.fxxk.dedyn.io",
+    "region": "DK",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ie.fxxk.dedyn.io",
+    "region": "IE",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.cz.fxxk.dedyn.io",
+    "region": "CZ",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ro.fxxk.dedyn.io",
+    "region": "RO",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.bg.fxxk.dedyn.io",
+    "region": "BG",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.hu.fxxk.dedyn.io",
+    "region": "HU",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.gr.fxxk.dedyn.io",
+    "region": "GR",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ua.fxxk.dedyn.io",
+    "region": "UA",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.my.fxxk.dedyn.io",
+    "region": "MY",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.th.fxxk.dedyn.io",
+    "region": "TH",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.vn.fxxk.dedyn.io",
+    "region": "VN",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.id.fxxk.dedyn.io",
+    "region": "ID",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.nz.fxxk.dedyn.io",
+    "region": "NZ",
+    "category": "FXXK Regions",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.aws.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "AWS",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.gcp.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "GCP",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.azure.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "AZURE",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.hetzner.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "HETZNER",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ovh.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "OVH",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.linode.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "LINODE",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.contabo.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "CONTABO",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.netcup.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "NETCUP",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.tencent.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "TENCENT",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.huawei.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "HUAWEI",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.m247.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "M247",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.datacamp.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "DATACAMP",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.leaseweb.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "LEASEWEB",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.scaleway.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "SCALEWAY",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.gcore.fxxk.dedyn.io",
+    "region": "GLOBAL",
+    "category": "FXXK Cloud",
+    "provider": "GCORE",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.us.090227.xyz",
+    "region": "US",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.us.hw.090227.xyz",
+    "region": "US",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.sg.090227.xyz",
+    "region": "SG",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.sg.hw.090227.xyz",
+    "region": "SG",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.jp.090227.xyz",
+    "region": "JP",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.jp.hw.090227.xyz",
+    "region": "JP",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.hk.090227.xyz",
+    "region": "HK",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.hk.hw.090227.xyz",
+    "region": "HK",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.kr.090227.xyz",
+    "region": "KR",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.kr.hw.090227.xyz",
+    "region": "KR",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.de.090227.xyz",
+    "region": "DE",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.de.hw.090227.xyz",
+    "region": "DE",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.nl.090227.xyz",
+    "region": "NL",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.nl.hw.090227.xyz",
+    "region": "NL",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.uk.090227.xyz",
+    "region": "UK",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.uk.hw.090227.xyz",
+    "region": "UK",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.fr.090227.xyz",
+    "region": "FR",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.fr.hw.090227.xyz",
+    "region": "FR",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.tw.090227.xyz",
+    "region": "TW",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.tw.hw.090227.xyz",
+    "region": "TW",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ca.090227.xyz",
+    "region": "CA",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ca.hw.090227.xyz",
+    "region": "CA",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.au.090227.xyz",
+    "region": "AU",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.au.hw.090227.xyz",
+    "region": "AU",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.fi.090227.xyz",
+    "region": "FI",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.fi.hw.090227.xyz",
+    "region": "FI",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.se.090227.xyz",
+    "region": "SE",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.se.hw.090227.xyz",
+    "region": "SE",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.pl.090227.xyz",
+    "region": "PL",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.pl.hw.090227.xyz",
+    "region": "PL",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.tr.090227.xyz",
+    "region": "TR",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.tr.hw.090227.xyz",
+    "region": "TR",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.it.090227.xyz",
+    "region": "IT",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.it.hw.090227.xyz",
+    "region": "IT",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.es.090227.xyz",
+    "region": "ES",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.es.hw.090227.xyz",
+    "region": "ES",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ch.090227.xyz",
+    "region": "CH",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ch.hw.090227.xyz",
+    "region": "CH",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.at.090227.xyz",
+    "region": "AT",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.at.hw.090227.xyz",
+    "region": "AT",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.in.090227.xyz",
+    "region": "IN",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.in.hw.090227.xyz",
+    "region": "IN",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.br.090227.xyz",
+    "region": "BR",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.br.hw.090227.xyz",
+    "region": "BR",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ae.090227.xyz",
+    "region": "AE",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ae.hw.090227.xyz",
+    "region": "AE",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ru.090227.xyz",
+    "region": "RU",
+    "category": "090227.xyz Regions",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ru.hw.090227.xyz",
+    "region": "RU",
+    "category": "090227.xyz HW",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.aws.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz Cloud",
+    "provider": "AWS",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.gcp.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz Cloud",
+    "provider": "GCP",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.azure.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz Cloud",
+    "provider": "AZURE",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.hetzner.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz Cloud",
+    "provider": "HETZNER",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.ovh.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz Cloud",
+    "provider": "OVH",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.linode.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz Cloud",
+    "provider": "LINODE",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.tencent.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz Cloud",
+    "provider": "TENCENT",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.huawei.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz Cloud",
+    "provider": "HUAWEI",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.m247.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz Cloud",
+    "provider": "M247",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.datacamp.hw.090227.xyz",
+    "region": "GLOBAL",
+    "category": "090227.xyz Cloud",
+    "provider": "DATACAMP",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.bestcf.top",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "BestCF",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "bestcf.onecf.eu.org",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "OneCF",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "cf.090227.xyz",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "090227",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "cf.877774.xyz",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "877774",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "cf.877771.xyz",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "877771",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "cf.515188.xyz",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "515188",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "cf.900501.xyz",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "900501",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "cfip.xxxxxxxx.tk",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "Community",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxy.edgetunnel.eu.org",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "EdgeTunnel",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.edgetunnel.eu.org",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "EdgeTunnel",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "hk.proxyip.fxxk.dedyn.io",
+    "region": "HK",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "sg.proxyip.fxxk.dedyn.io",
+    "region": "SG",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "jp.proxyip.fxxk.dedyn.io",
+    "region": "JP",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "us.proxyip.fxxk.dedyn.io",
+    "region": "US",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "de.proxyip.fxxk.dedyn.io",
+    "region": "DE",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "nl.proxyip.fxxk.dedyn.io",
+    "region": "NL",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "kr.proxyip.fxxk.dedyn.io",
+    "region": "KR",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "uk.proxyip.fxxk.dedyn.io",
+    "region": "GB",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "fr.proxyip.fxxk.dedyn.io",
+    "region": "FR",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "tw.proxyip.fxxk.dedyn.io",
+    "region": "TW",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ca.proxyip.fxxk.dedyn.io",
+    "region": "CA",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "au.proxyip.fxxk.dedyn.io",
+    "region": "AU",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "tr.proxyip.fxxk.dedyn.io",
+    "region": "TR",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "fi.proxyip.fxxk.dedyn.io",
+    "region": "FI",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "se.proxyip.fxxk.dedyn.io",
+    "region": "SE",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "pl.proxyip.fxxk.dedyn.io",
+    "region": "PL",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "ae.proxyip.fxxk.dedyn.io",
+    "region": "AE",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "in.proxyip.fxxk.dedyn.io",
+    "region": "IN",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "br.proxyip.fxxk.dedyn.io",
+    "region": "BR",
+    "category": "Community Extra",
+    "provider": "FXXK",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.amclubs.camdvr.org",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.amclubs.kozow.com",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.us.amclubs.camdvr.org",
+    "region": "US",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.de.amclubs.camdvr.org",
+    "region": "DE",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.sg.amclubs.camdvr.org",
+    "region": "SG",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.jp.amclubs.camdvr.org",
+    "region": "JP",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.hk.amclubs.camdvr.org",
+    "region": "HK",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.kr.amclubs.camdvr.org",
+    "region": "KR",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.nl.amclubs.camdvr.org",
+    "region": "NL",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.uk.amclubs.camdvr.org",
+    "region": "GB",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.fr.amclubs.camdvr.org",
+    "region": "FR",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.tw.amclubs.camdvr.org",
+    "region": "TW",
+    "category": "Community Extra",
+    "provider": "AMClubs",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "cdn.2020111.xyz",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "cf.2020111.xyz",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.2020111.xyz",
+    "region": "GLOBAL",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.us.2020111.xyz",
+    "region": "US",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.de.2020111.xyz",
+    "region": "DE",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.sg.2020111.xyz",
+    "region": "SG",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.hk.2020111.xyz",
+    "region": "HK",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.jp.2020111.xyz",
+    "region": "JP",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.kr.2020111.xyz",
+    "region": "KR",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.nl.2020111.xyz",
+    "region": "NL",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.uk.2020111.xyz",
+    "region": "GB",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  },
+  {
+    "domain": "proxyip.fr.2020111.xyz",
+    "region": "FR",
+    "category": "Community Extra",
+    "provider": "2020111",
+    "tier": "matrix",
+    "port": 443
+  }
+]

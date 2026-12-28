@@ -1,0 +1,4 @@
+-keep class ir.mili.proxyipradar.core.RustCoreBridge { *; }
+-keep interface ir.mili.proxyipradar.core.ScanProgressCallback { *; }
+-keepattributes *Annotation*
+-keepclassmembers class ir.mili.proxyipradar.model.** { *; }
