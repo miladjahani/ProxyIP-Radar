@@ -18,6 +18,17 @@ import kotlinx.coroutines.launch
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 
+enum class ExportMode(val label: String) {
+    IP_PORT_NEWLINE("با پورت — زیر هم (IP:Port)"),
+    IP_ONLY_NEWLINE("بدون پورت — زیر هم (IP)"),
+    IP_PORT_COMMA("با پورت — با کاما (IP:Port,)"),
+    IP_ONLY_COMMA("بدون پورت — با کاما (IP,)"),
+    VLESS_PROXYIP_NEWLINE("پارامتر &proxyip= زیر هم"),
+    MILI_P_COMMA("پارامتر &p= با کاما"),
+    CSV_FULL("جدول کامل CSV (پینگ، جیتر، سرعت، Colo)"),
+    JSON_FULL("خروجی کامل JSON"),
+}
+
 data class RadarUiState(
     val domains: List<ProxyDomainItem> = emptyList(),
     val results: List<CheckResult> = emptyList(),
@@ -27,13 +38,13 @@ data class RadarUiState(
     val total: Int = 0,
     val workingCount: Int = 0,
     val failedCount: Int = 0,
-    val statusText: String = "آماده اسکن با هسته Rust",
+    val statusText: String = "آماده اسکن مستقیم روی شبکه ایران (بدون VPN)",
     val selectedCategory: String = "همه",
     val onlyWorkingFilter: Boolean = true,
 )
 
 class RadarViewModel(application: Application) : AndroidViewModel(application) {
-    private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
+    private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true; prettyPrint = true }
 
     private val _uiState = MutableStateFlow(RadarUiState())
     val uiState: StateFlow<RadarUiState> = _uiState.asStateFlow()
@@ -53,7 +64,7 @@ class RadarViewModel(application: Application) : AndroidViewModel(application) {
                 _uiState.update {
                     it.copy(
                         domains = list,
-                        statusText = "${list.size} دامنه پیشفرض آماده اسکن"
+                        statusText = "${list.size} دامنه پیشفرض آماده اسکن (حالت ایران بدون VPN)"
                     )
                 }
             }
@@ -74,7 +85,7 @@ class RadarViewModel(application: Application) : AndroidViewModel(application) {
 
     fun cancelScan() {
         RustCoreBridge.nativeCancelScan()
-        _uiState.update { it.copy(isScanning = false, statusText = "اسکن توسط کاربر متوقف شد") }
+        _uiState.update { it.copy(isScanning = false, statusText = "اسکن متوقف شد") }
     }
 
     fun scanSingleOrBatch(rawInput: String) {
@@ -112,7 +123,7 @@ class RadarViewModel(application: Application) : AndroidViewModel(application) {
                 total = targets.size,
                 workingCount = 0,
                 failedCount = 0,
-                statusText = "در حال Resolve کردن ${targets.size} هدف از طریق DoH..."
+                statusText = "در حال Resolve کردن ${targets.size} هدف (DoH ایران + DNS سیستم)..."
             )
         }
 
@@ -131,7 +142,9 @@ class RadarViewModel(application: Application) : AndroidViewModel(application) {
                             prog.latest?.let { liveList.add(it) }
                             val sorted = liveList.sortedWith(
                                 compareByDescending<CheckResult> { it.success }
+                                    .thenBy { it.packetLossPct }
                                     .thenBy { it.responseTimeMs }
+                                    .thenByDescending { it.downloadMbps }
                             )
                             _uiState.update { state ->
                                 state.copy(
@@ -140,7 +153,7 @@ class RadarViewModel(application: Application) : AndroidViewModel(application) {
                                     workingCount = prog.working,
                                     failedCount = prog.failed,
                                     results = sorted,
-                                    statusText = "در حال تست: ${prog.completed}/${prog.total} | سالم: ${prog.working}"
+                                    statusText = "تست زنده: ${prog.completed}/${prog.total} | سالم: ${prog.working}"
                                 )
                             }
                         }
@@ -168,12 +181,49 @@ class RadarViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun exportWorking(format: String): String {
-        val working = _uiState.value.results.filter { it.success }
-        return when (format) {
-            "vless_param" -> working.joinToString("\n") { "&proxyip=${it.candidate}" }
-            "mili_p" -> working.joinToString("\n") { "&p=${it.candidate}" }
-            else -> working.joinToString("\n") { it.candidate }
+    fun exportWorking(mode: ExportMode, maxLossPct: Double = 100.0): String {
+        val working = _uiState.value.results
+            .filter { it.success && it.packetLossPct <= maxLossPct }
+            .distinctBy { it.candidate }
+
+        if (working.isEmpty()) return ""
+
+        return when (mode) {
+            ExportMode.IP_PORT_NEWLINE ->
+                working.joinToString("\n") { it.candidate }
+            ExportMode.IP_ONLY_NEWLINE ->
+                working.map { it.proxyIp }.distinct().joinToString("\n")
+            ExportMode.IP_PORT_COMMA ->
+                working.joinToString(",") { it.candidate }
+            ExportMode.IP_ONLY_COMMA ->
+                working.map { it.proxyIp }.distinct().joinToString(",")
+            ExportMode.VLESS_PROXYIP_NEWLINE ->
+                working.joinToString("\n") { "&proxyip=${it.candidate}" }
+            ExportMode.MILI_P_COMMA ->
+                working.joinToString(",") { "&p=${it.candidate}" }
+            ExportMode.CSV_FULL -> {
+                val header = "IP,Port,Colo,Ping_ms,Min_ms,Max_ms,Jitter_ms,PacketLoss_%,Download_Mbps,Upload_Mbps,Country,ASN,SourceDomain"
+                val rows = working.map { r ->
+                    listOf(
+                        r.proxyIp,
+                        r.portRemote.toString(),
+                        r.colo ?: "",
+                        r.responseTimeMs.toString(),
+                        r.minPingMs.toString(),
+                        r.maxPingMs.toString(),
+                        r.jitterMs.toString(),
+                        r.packetLossPct.toString(),
+                        r.downloadMbps.toString(),
+                        r.uploadMbps.toString(),
+                        r.country ?: "",
+                        r.asn ?: "",
+                        r.sourceDomain ?: ""
+                    ).joinToString(",")
+                }
+                (listOf(header) + rows).joinToString("\n")
+            }
+            ExportMode.JSON_FULL ->
+                json.encodeToString(working)
         }
     }
 }

@@ -29,7 +29,7 @@ static RUNTIME: Lazy<Runtime> = Lazy::new(|| {
 
 static HTTP_CLIENT: Lazy<Client> = Lazy::new(|| {
     Client::builder()
-        .timeout(Duration::from_secs(10))
+        .timeout(Duration::from_secs(8))
         .pool_max_idle_per_host(64)
         .build()
         .expect("Failed to build reqwest client")
@@ -38,9 +38,7 @@ static HTTP_CLIENT: Lazy<Client> = Lazy::new(|| {
 static CANCEL_FLAG: Lazy<Arc<AtomicBool>> = Lazy::new(|| Arc::new(AtomicBool::new(false)));
 
 fn get_string(env: &mut JNIEnv, input: JString) -> String {
-    env.get_string(&input)
-        .map(|s| s.into())
-        .unwrap_or_default()
+    env.get_string(&input).map(|s| s.into()).unwrap_or_default()
 }
 
 fn to_jstring(env: &mut JNIEnv, s: &str) -> jstring {
@@ -78,14 +76,8 @@ pub extern "system" fn Java_ir_mili_proxyipradar_core_RustCoreBridge_nativeResol
 ) -> jstring {
     let raw = get_string(&mut env, target);
     let doh = get_string(&mut env, doh_url);
-    let doh_effective = if doh.trim().is_empty() {
-        "https://cloudflare-dns.com/dns-query".to_string()
-    } else {
-        doh
-    };
-
     let candidates = RUNTIME.block_on(async {
-        resolve_target_to_candidates(&HTTP_CLIENT, &doh_effective, &raw).await
+        resolve_target_to_candidates(&HTTP_CLIENT, &doh, &raw).await
     });
     let list: Vec<String> = candidates.into_iter().map(|(c, _)| c).collect();
     let out = serde_json::to_string(&list).unwrap_or_else(|_| "[]".to_string());
@@ -106,30 +98,8 @@ pub extern "system" fn Java_ir_mili_proxyipradar_core_RustCoreBridge_nativeCheck
     let results: Vec<CheckResult> = RUNTIME.block_on(async {
         let resolved = resolve_target_to_candidates(&HTTP_CLIENT, &config.doh_url, &raw).await;
         if resolved.is_empty() {
-            return vec![CheckResult {
-                candidate: raw.clone(),
-                source_domain: Some(raw.clone()),
-                success: false,
-                proxy_ip: raw,
-                port_remote: 443,
-                inferred_stack: "none".to_string(),
-                supports_ipv4: false,
-                supports_ipv6: false,
-                dual_stack: false,
-                response_time_ms: 0,
-                colo: None,
-                country: None,
-                city: None,
-                asn: None,
-                as_org: None,
-                exit_ip: None,
-                loc: None,
-                engine_mode: config.mode.clone(),
-                message: Some("Could not resolve domain via DoH".to_string()),
-                probe_results: None,
-            }];
+            return Vec::new();
         }
-
         let concurrency = config.concurrency.clamp(1, 64);
         stream::iter(resolved)
             .map(|(cand, src)| {
@@ -145,8 +115,6 @@ pub extern "system" fn Java_ir_mili_proxyipradar_core_RustCoreBridge_nativeCheck
     to_jstring(&mut env, &out)
 }
 
-/// High-concurrency batch scanner with live JNI progress callback:
-/// callback.onProgress(progressJson: String)
 #[no_mangle]
 pub extern "system" fn Java_ir_mili_proxyipradar_core_RustCoreBridge_nativeBatchScan(
     mut env: JNIEnv,
@@ -164,7 +132,7 @@ pub extern "system" fn Java_ir_mili_proxyipradar_core_RustCoreBridge_nativeBatch
 
     let concurrency = config.concurrency.clamp(1, 128);
 
-    // Phase 1: Concurrent DoH resolution & IP:port deduplication
+    // Phase 1: Iran-ready concurrent DoH + System DNS resolution & IP:Port dedup
     let resolved_pairs: Vec<(String, Option<String>)> = RUNTIME.block_on(async {
         let mut dedup_input = HashSet::new();
         let unique_inputs: Vec<String> = targets
@@ -245,6 +213,7 @@ pub extern "system" fn Java_ir_mili_proxyipradar_core_RustCoreBridge_nativeBatch
             total,
             working: working.load(Ordering::Relaxed),
             failed: failed.load(Ordering::Relaxed),
+            phase: "scanning".to_string(),
             latest: Some(res.clone()),
         };
         all_results.push(res);
@@ -268,11 +237,13 @@ pub extern "system" fn Java_ir_mili_proxyipradar_core_RustCoreBridge_nativeBatch
 
     handle.abort();
 
-    // Sort working first by lowest latency
+    // Rank: Working first -> lowest packet loss -> lowest ping -> highest download speed
     all_results.sort_by(|a, b| {
         b.success
             .cmp(&a.success)
+            .then_with(|| a.packet_loss_pct.total_cmp(&b.packet_loss_pct))
             .then_with(|| a.response_time_ms.cmp(&b.response_time_ms))
+            .then_with(|| b.download_mbps.total_cmp(&a.download_mbps))
     });
 
     let out = serde_json::to_string(&all_results).unwrap_or_else(|_| "[]".to_string());

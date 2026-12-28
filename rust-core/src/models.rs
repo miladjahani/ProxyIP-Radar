@@ -25,19 +25,6 @@ pub struct ExitInfo {
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
-pub struct SingleProbeResult {
-    pub ok: bool,
-    pub exit: Option<ExitInfo>,
-    pub error: Option<String>,
-}
-
-#[derive(Debug, Clone, Serialize, Deserialize)]
-pub struct ProbeResults {
-    pub ipv4: Option<SingleProbeResult>,
-    pub ipv6: Option<SingleProbeResult>,
-}
-
-#[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct CheckResult {
     pub candidate: String,
     pub source_domain: Option<String>,
@@ -50,8 +37,15 @@ pub struct CheckResult {
     pub supports_ipv4: bool,
     pub supports_ipv6: bool,
     pub dual_stack: bool,
+    /// Real average ping (ms)
     #[serde(rename = "responseTime")]
     pub response_time_ms: u64,
+    pub min_ping_ms: u64,
+    pub max_ping_ms: u64,
+    pub jitter_ms: f64,
+    pub packet_loss_pct: f64,
+    pub download_mbps: f64,
+    pub upload_mbps: f64,
     pub colo: Option<String>,
     pub country: Option<String>,
     pub city: Option<String>,
@@ -61,7 +55,6 @@ pub struct CheckResult {
     pub loc: Option<String>,
     pub engine_mode: String,
     pub message: Option<String>,
-    pub probe_results: Option<ProbeResults>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -70,6 +63,7 @@ pub struct BatchProgress {
     pub total: usize,
     pub working: usize,
     pub failed: usize,
+    pub phase: String,
     pub latest: Option<CheckResult>,
 }
 
@@ -77,10 +71,15 @@ pub struct BatchProgress {
 pub struct ScanConfig {
     pub concurrency: usize,
     pub timeout_ms: u64,
-    /// "native_tls" | "worker_api" | "hybrid"
+    /// "iran_direct" (default, works without VPN in Iran) | "native_tls" | "worker_api" | "hybrid"
     pub mode: String,
+    pub ping_samples: usize,
+    pub enable_speed_test: bool,
+    pub download_bytes: usize,
+    pub upload_bytes: usize,
     pub doh_url: String,
     pub worker_api_base: String,
+    pub trace_sni_host: String,
     pub ipv4_probe_host: String,
     pub ipv6_probe_host: String,
 }
@@ -88,11 +87,16 @@ pub struct ScanConfig {
 impl Default for ScanConfig {
     fn default() -> Self {
         Self {
-            concurrency: 32,
-            timeout_ms: 4500,
-            mode: "native_tls".to_string(),
-            doh_url: "https://cloudflare-dns.com/dns-query".to_string(),
+            concurrency: 28,
+            timeout_ms: 4000,
+            mode: "iran_direct".to_string(),
+            ping_samples: 4,
+            enable_speed_test: true,
+            download_bytes: 512_000, // 500 KB fast real throughput test
+            upload_bytes: 262_144,   // 256 KB upload test
+            doh_url: "https://dns.alidns.com/resolve".to_string(),
             worker_api_base: "https://check.proxyip.cmliussss.net".to_string(),
+            trace_sni_host: "speed.cloudflare.com".to_string(),
             ipv4_probe_host: "ipv4.090227.xyz".to_string(),
             ipv6_probe_host: "ipv6.090227.xyz".to_string(),
         }

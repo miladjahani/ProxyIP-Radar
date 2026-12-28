@@ -1,8 +1,8 @@
 [package]
 name = "proxyip_core"
-version = "1.0.0"
+version = "2.0.0"
 edition = "2021"
-description = "High-concurrency Rust ProxyIP resolver and TLS/Worker prober for Android (JNI)"
+description = "Iran-ready high-concurrency Rust ProxyIP resolver, TLS prober, jitter/loss & speed tester for Android (JNI)"
 
 [lib]
 name = "proxyip_core"

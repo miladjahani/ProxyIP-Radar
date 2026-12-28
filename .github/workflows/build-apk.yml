@@ -55,20 +55,23 @@ jobs:
         working-directory: android-app
         run: |
           gradle assembleDebug --no-daemon
-          cp app/build/outputs/apk/debug/app-debug.apk ../ProxyIP-Radar-v1.0.0.apk
+          cp app/build/outputs/apk/debug/app-debug.apk ../ProxyIP-Radar-v2.0.0.apk
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ProxyIP-Radar-APK
-          path: ProxyIP-Radar-v1.0.0.apk
+          name: ProxyIP-Radar-v2.0.0-APK
+          path: ProxyIP-Radar-v2.0.0.apk
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.0
-          name: ProxyIP Radar v1.0.0 (Rust Core + 422 Domains)
+          tag_name: v2.0.0
+          name: ProxyIP Radar v2.0.0 (Iran No-VPN + Speed/Jitter/Loss + All Exports)
           body: |
-            اپلیکیشن اندروید **رادار پروکسی‌آی‌پی (ProxyIP Radar)** با هسته نیتیو Rust و ۴۲۲ دامنه پروکسی‌آی‌پی پیشفرض.
-            فایل `ProxyIP-Radar-v1.0.0.apk` را مستقیماً روی اندروید نصب کنید.
-          files: ProxyIP-Radar-v1.0.0.apk
+            نسخه **v2.0.0** اپلیکیشن اندروید **رادار پروکسی‌آی‌پی (ProxyIP Radar)** با هسته نیتیو Rust:
+            - کارکرد کامل روی شبکه ایران **بدون نیاز به VPN** (زنجیره DoH باز ایران `AliDNS / DNSPod / Google / 1.1.1.1` + DNS سیستم + پروب مستقیم TLS `speed.cloudflare.com/cdn-cgi/trace`)
+            - ثبت کامل **پینگ واقعی (Avg/Min/Max)**، **جیتر (ms)**، **پیکت لاست (%)**، **سرعت واقعی دانلود و آپلود (Mbps)** و **Colo**
+            - **استخراج و خروجی کامل در همه فرمت‌ها**: با پورت زیر هم، بدون پورت زیر هم، با پورت و کاما، بدون پورت و کاما، `&proxyip=`، `&p=`، CSV کامل و JSON
+            - بانک **۴۲۲ دامنه پروکسی‌آی‌پی پیشفرض**
+          files: ProxyIP-Radar-v2.0.0.apk
